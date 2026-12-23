@@ -1,0 +1,5 @@
+{
+  "name": "Cloud Video Studio",
+  "image": "https://microsoft.com",
+  "postCreateCommand": "sudo apt-get update && sudo apt-get install -y ffmpeg && pip install moviepy"
+}
